@@ -4,6 +4,7 @@ A complete **Full Stack Web Application** for providing Notes, Interview Questio
 
 # 🌐 Live Website
 👉 https://csenotes.com
+"Note: Live server was spun down after initial run due to AWS/domain hosting costs; full source code and setup guide are available below."
 
 # 📌 Project Overview
 CSE Notes is a platform where users can:
